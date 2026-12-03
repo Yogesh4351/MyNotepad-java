@@ -14,14 +14,18 @@ private JMenuItem exit;
 private JMenuItem save;
 private JMenuItem font;
 private Font textFont;
+private Container container;
+private JScrollPane scrollPane;
 Notepad()
 {
 super("MyNotepad");
 textArea=new JTextArea();
 menuBar=new JMenuBar();
 borderLayout=new BorderLayout();
+scrollPane=new JScrollPane(textArea,JScrollPane.VERTICAL_SCROLLBAR_ALWAYS,JScrollPane.HORIZONTAL_SCROLLBAR_AS_NEEDED);
 setLayout(borderLayout);
-add(textArea);
+//add(textArea,BorderLayout.CENTER);
+add(scrollPane);
 textFont=new Font("serif",Font.PLAIN,24);
 textArea.setFont(textFont);
 Menu1=new JMenu("File");

@@ -1,1 +1,1 @@
-java -classpath ..\classes MyNotepad
+java -classpath c:\project\notepadGUI\classes MyNotepad
